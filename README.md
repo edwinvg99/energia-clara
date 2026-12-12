@@ -2,7 +2,7 @@
 
 Plataforma web educativa e informativa sobre el mercado de energía eléctrica en Colombia, desarrollada como proyecto de tesis para el Tecnológico de Antioquia - Institución Universitaria.
 
-🔗 **Demo en producción:** [energiaclara.up.railway.app](https://energiaclara.up.railway.app)
+🖼️ **Capturas y detalles:** en mi [portafolio](https://edwin-portafolio.up.railway.app/#projects). La demo pública se retiró para no pagar el servidor; puedo mostrarla en vivo en una entrevista.
 
 ---
 
